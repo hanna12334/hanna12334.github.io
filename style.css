@@ -1,0 +1,15 @@
+p
+
+
+{color:red;
+font-size:x-large;
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body
+
+{
+    background-color:blueviolet;
+    background-image:url(pexels-photo-2693529.webp);
+    max-width: 800px;
+    margin:auto;
+}
